@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'">
+<title>3MF Manager</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="app.js"></script>
+</head>
+<body>
+<section id="welcome">
+  <img src="mark.svg" width="104" alt="">
+  <h1>3MF Manager</h1>
+  <p>Browse 3MF previews in a folder and its subfolders.</p>
+  <button class="primary open"><i data-i="open"></i>Choose Folder…</button>
+  <small>⌘ O</small>
+</section>
+<div id="library" hidden>
+  <aside>
+    <div class="brand"><img src="mark.svg" alt="" width="28">3MF Manager</div>
+    <button class="open"><i data-i="open"></i>Choose Folder…</button>
+    <div class="group" id="rootName"></div>
+    <nav id="folders"></nav>
+    <div id="warning" hidden></div>
+  </aside>
+  <main>
+    <header>
+      <div class="title"><h1 id="heading"></h1><p id="summary"></p></div>
+      <label class="search"><i data-i="search"></i><input type="search" id="search" placeholder="Search models" aria-label="Search models"></label>
+      <button id="refresh" class="icon" title="Refresh (⌘R)"><i data-i="refresh"></i></button>
+    </header>
+    <div class="tools">
+      <label class="sort"><i data-i="sort"></i><select id="sort" aria-label="Sort models">
+        <option value="name">Name</option><option value="new">Newest first</option><option value="old">Oldest first</option><option value="big">Largest first</option><option value="small">Smallest first</option>
+      </select></label>
+      <span class="space"></span>
+      <i data-i="grid"></i><input id="scale" aria-label="Thumbnail size" type="range" min="128" max="300" step="4" value="184">
+      <button id="select">Select</button>
+    </div>
+    <div id="scroll">
+      <div id="gallery"></div>
+      <div id="empty" hidden><i data-i="cube"></i><h2></h2><p></p></div>
+    </div>
+    <footer hidden id="bulk">
+      <button id="all">Select all</button><span id="chosen"></span><span class="space"></span>
+      <button id="trashMany" class="danger"><i data-i="trash"></i>Move to Trash…</button>
+    </footer>
+  </main>
+</div>
+<section id="detail" hidden>
+  <header>
+    <button id="back"><i data-i="left"></i>Gallery</button>
+    <span class="space"></span>
+    <button class="icon" id="prev" title="Previous (←)"><i data-i="left"></i></button>
+    <span id="position"></span>
+    <button class="icon" id="next" title="Next (→)"><i data-i="right"></i></button>
+  </header>
+  <div class="split">
+    <section class="viewer"><div id="stage"></div><div id="tabs"></div></section>
+    <article>
+      <h2 id="file"></h2>
+      <dl>
+        <dt>Size</dt><dd id="bytes"></dd>
+        <dt>Modified</dt><dd id="modified"></dd>
+        <dt>Folder</dt><dd id="path"></dd>
+      </dl>
+      <button id="reveal"><i data-i="finder"></i>Show in Finder</button>
+      <div class="space"></div>
+      <button id="trash" class="danger"><i data-i="trash"></i>Move to Trash…</button>
+    </article>
+  </div>
+</section>
+<div id="notice" role="status" hidden></div>
+<div id="busy" hidden><div class="loader"></div></div>
+</body></html>

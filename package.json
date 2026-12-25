@@ -1,0 +1,13 @@
+{
+  "name": "3mf-manager",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "./build.sh",
+    "start": "open '3MF Manager.app'"
+  },
+  "dependencies": {
+    "esbuild": "0.28.1",
+    "three": "0.180.0"
+  }
+}

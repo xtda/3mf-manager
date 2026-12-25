@@ -1,0 +1,4 @@
+node_modules/
+*.app/
+AppIcon.icns
+.DS_Store
