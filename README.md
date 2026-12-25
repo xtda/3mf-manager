@@ -2,6 +2,8 @@
 
 Browse 3MF files on macOS, inspect individual print plates and rotate models, then move unwanted files to the Trash. Previews stay on your Mac.
 
+![The 3MF Manager gallery with eight models, folder filters, file sizes and modification dates](docs/screenshots/gallery.png)
+
 ## Get the app
 
 [Download the latest release](https://github.com/xtda/3mf-manager/releases/latest) for Apple silicon on macOS 13 or later. Unzip it and open **3MF Manager.app**. The app runs offline using AppKit, WebKit and a bundled Three.js viewer. It requires no separate server or Node installation.
@@ -9,6 +11,10 @@ Browse 3MF files on macOS, inspect individual print plates and rotate models, th
 The download is ad hoc signed and has no Apple notarization. macOS may block it on first launch. You can also build it locally from the source below.
 
 ## Browse and review
+
+| Inspect individual print plates | Rotate and zoom in 3D |
+| --- | --- |
+| [![Plate 1 of a two-plate planter with the plate controls below the preview](docs/screenshots/plate-preview.png)](docs/screenshots/plate-preview.png) | [![A spiral vase rendered in the interactive 3D viewer](docs/screenshots/3d-view.png)](docs/screenshots/3d-view.png) |
 
 - **⌘O** opens the folder chooser. The scanner includes visible subfolders on the same volume and skips symlinks and package contents.
 - **⌘F** searches names and relative paths. Sort by name, file size or modification date. **⌘R** rescans the folder and clears the selection.
